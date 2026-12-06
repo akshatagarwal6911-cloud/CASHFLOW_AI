@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    background-color: #f4f7fb;
+    color: #0f172a;
+    height: 100%;
+    margin: 0;
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "CashFlow_AI",
+    "slug": "cashflow-ai",
+    "scheme": "cashflowai",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/images/cashflow.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/cashflow.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F4F7FB"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cashflowai.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/cashflow.png",
+        "backgroundColor": "#2563EB"
+      },
+      "package": "com.cashflowai.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/cashflow.png",
+      "name": "CashFlow_AI",
+      "shortName": "CashFlow_AI",
+      "themeColor": "#F4F7FB",
+      "backgroundColor": "#F4F7FB"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-image-picker",
+      "expo-speech-recognition",
+      "expo-audio"
+    ]
+  }
+}
